@@ -47,7 +47,7 @@ accuracy 0.77, high-risk precision 0.60, recall 0.72, F1 0.65, **ROC-AUC 0.807**
 
 ## Run it yourself
 ```bash
-git clone https:/sunil-joshi07/github.com//CodeAlpha_CreditScoring.git
+git clone https://github.com/sunil-joshi07/CodeAlpha_CreditScoring
 cd CodeAlpha_CreditScoring
 pip install -r requirements.txt
 python credit_scoring.py
